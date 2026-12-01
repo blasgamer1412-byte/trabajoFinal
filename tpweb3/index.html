@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Los crimenes de la calle Morgue</title>
+  <link href="https://cdn.jsdelivr.net/npm/beercss@5.0.3/dist/cdn/beer.min.css" rel="stylesheet">
+  <script type="module" src="https://cdn.jsdelivr.net/npm/beercss@5.0.3/dist/cdn/beer.min.js"></script>
+  <script type="module"
+    src="https://cdn.jsdelivr.net/npm/material-dynamic-colors@1.1.4/dist/cdn/material-dynamic-colors.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
+  <script src="sketch-dialog.js"></script>
+
+</head>
+
+<body class="light">
+  <div class="pagina">
+
+    <header>
+      <h1>Los crimenes de la calle Morgue</h1>
+      
+      <nav aria-label="Navegación principal">
+        <button onclick="location.href='#sobre-la-novela'">Sobre la novela gráfica</button>
+        <button onclick="location.href='#aventura'">Aventura gráfica</button>
+        <button onclick="location.href='#finales'">Finales</button>
+        <button onclick="location.href='#integrantes'">Integrantes</button>
+      </nav>
+      <hr class="large">
+    </header>
+
+    <main>
+      <figure class="imagen">
+        <img src="data/pantalla0.jpg" alt="imagen portada" width="800">
+      </figure>
+
+      <section id="sobre-la-novela" class="sobre-la-novela">
+        <h2>Sobre la novela gráfica</h2>
+        <div class="divisor" aria-hidden="true"></div>
+        <div class="texto">
+          <p>Se produce el bárbaro asesinato de dos mujeres, madre e hija, en un apartamento de una populosa
+            calle de París. Las primeras investigaciones no dan resultado alguno, evidenciándose la impotencia de la
+            policía para esclarecer los hechos. Finalmente se hace cargo del asunto un detective aficionado, M. Dupin,
+            que tras intensa y brillante investigación, ofrece una explicación extraordinaria.</p>
+            <hr class="large">
+        </div>
+      </section>
+
+      <section id="aventura" class="aventura">
+        <h2>La aventura gráfica</h2>
+        <button class="responsive" data-sketch="aventura/index.html">Acceso a la aventura gráfica</button>
+      </section>
+
+      <section id="juego" class="juego">
+        <h2>El videojuego</h2>
+        <button class="responsive" data-sketch="juego/index.html">Acceso al videojuego</button>
+      </section>
+
+      <section id="finales">
+        <h2>Los finales</h2>
+        <div class="divisor" aria-hidden="true"></div>
+        <div class="grid">
+          <article class="s12 m4 secondary-container">
+            <h3>Final clásico</h3>
+            <p>El marinero confiesa todo voluntariamente a Dupin. Capturan al animal sin que nadie más salga herido, y
+              Le Bon queda libre de inmediato.</p>
+          </article>
+          <article class="s12 m4 secondary-container">
+            <h3>Final heroico</h3>
+            <p>La verdad se revela, un orangután escapado cometió los asesinatos. Le Bon es liberado y el marinero asume
+              su responsabilidad por negligencia.</p>
+          </article>
+          <article class="s12 m4 secondary-container">
+            <h3>Final trágico</h3>
+            <p>Le Bon es condenado injustamente. El verdadero responsable nunca enfrenta las consecuencias, y la verdad
+              no llega a saberse.</p>
+          </article>
+        </div>
+      </section>
+<hr class="large">
+      <section id="integrantes">
+        <h2>Integrantes</h2>
+        <div class="divisor" aria-hidden="true"></div>
+        <ul class="integrantes">
+          <li><span class="nombre">Celeste Agorreca</span>
+          <li><span class="nombre">Blas Romero</span>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>Comisión 2</p>
+    </footer>
+
+  </div>
+  <script src="https://cdn.jsdelivr.net/gh/entorno3/sketch-dialog@2.0.0/sketch-dialog.js"></script>
+</body>
+
+</html>

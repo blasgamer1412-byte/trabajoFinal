@@ -1,0 +1,127 @@
+.im-fell-english-regular {
+    font-family: "IM Fell English", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.im-fell-english-regular-italic {
+    font-family: "IM Fell English", serif;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.libre-caslon-display-regular {
+    font-family: "Libre Caslon Display", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "IM Fell English", serif;
+    font-weight: 400;
+}
+
+p {
+    font-family: "Libre Caslon Display", serif;
+    font-weight: 800;
+}
+
+body.light,
+body.dark {
+    --secondary-container: #c0a570;
+    --on-secondary-container: #2a1c10;
+
+    --primary: #6e2f2a;
+    --on-primary: #efe0bd;
+
+    --background: #dcc693;
+    --on-background: #2a1c10;
+
+    --surface: #efe0bd;
+    --on-surface: #2a1c10;
+
+    --secondary-container: #e6d3a6;
+    --on-secondary-container: #2a1c10;
+}
+
+body {
+    padding: 1.5rem 2rem;
+}
+
+.pagina {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2.5rem 2rem;
+    text-align: center;
+    border: 5px double #6e2f2a;
+}
+
+.pagina hr {
+    height: 2px;
+    background-color: #6e2f2a;
+    border-color: #6e2f2a;
+}
+
+.pagina nav {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.pagina section {
+    margin-top: 5rem;
+}
+
+h1,
+h2,
+h3 {
+    margin: 0 0 2rem;
+}
+
+h1 {
+    margin-bottom: 3rem;
+}
+
+.pagina p {
+    line-height: 1.8;
+    margin-bottom: 1rem;
+}
+
+.sobre-la-novela .texto {
+    max-width: 65ch;
+    margin-inline: auto;
+    text-align: center;
+}
+
+.imagen {
+    margin: 1rem 0 0;
+}
+
+.imagen img {
+    max-width: 100%;
+    height: auto;
+}
+
+.grid {
+    gap: 1.5rem;
+}
+
+.pagina article {
+    padding: 1.5rem 1.2rem;
+}
+
+.integrantes {
+    list-style: none;
+    padding: 0;
+}
+
+.integrantes li {
+    margin-bottom: 1.5rem;
+}
+
+.pagina footer {
+    margin-top: 4rem;
+}
